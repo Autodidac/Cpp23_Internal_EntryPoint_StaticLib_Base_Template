@@ -7,6 +7,10 @@
 *.o
 *.obj
 
+# Module artifacts (C++23 / MSVC)
+*.ifc
+*_ifc.obj
+
 # Precompiled Headers
 *.gch
 *.pch
@@ -33,3 +37,8 @@
 
 x64/*
 .vs/*
+ifc/*
+obj/*
+build/*
+App/*
+mylib/*
