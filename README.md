@@ -179,3 +179,17 @@ It is a:
 - example of an **internal-entrypoint architecture** using pure C++23 and modules,
 suitable as a foundation for adding additional systems.
 
+## Layout (restructured)
+
+- `StaticLibEntryPoint.sln` at repo root
+- `Engine/`
+  - `mylib.vcxproj` (+ filters)
+  - `include/`, `modules/`, `src/`
+  - `examples/app/` (moved from root)
+
+## CMake
+
+```bash
+cmake -S . -B build
+cmake --build build --config Release
+```
