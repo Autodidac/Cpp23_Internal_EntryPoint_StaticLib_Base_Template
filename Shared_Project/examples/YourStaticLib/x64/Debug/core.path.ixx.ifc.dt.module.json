@@ -1,0 +1,22 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "x64\\Debug\\core.path.obj",
+            "outputs": [
+                "x64\\Debug\\core.path.ixx.ifc.dt.module.json",
+                "x64\\Debug\\core.path.ixx.ifc.dt.d.json",
+                "x64\\Debug\\core.path.ifc"
+            ],
+            "provides": [
+                {
+                    "logical-name": "core.path",
+                    "source-path": "c:\\users\\iammi\\source\\repos\\cpp23_internal_entrypoint_staticlib_base_template\\shared_project\\modules\\core.path.ixx",
+                    "is-interface": true
+                }
+            ],
+            "requires": []
+        }
+    ]
+}

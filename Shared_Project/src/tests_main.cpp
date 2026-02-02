@@ -1,5 +1,8 @@
 #include <cstdlib>
 
+#include <string>
+#include <string_view>
+
 import core.assert;
 import core.env;
 import core.error;
@@ -19,17 +22,17 @@ int main()
     that(core::math::lerp(0.0, 10.0, 0.5) == 5.0);
 
     // core.string
-    that(core::string::trim("  hi  ") == "hi");
+    that(core::string::trim("  hi  ") == std::string_view{ "hi" });
 
     // core.id (basic compile-time sanity)
     struct TagA {};
-    core::id::strong_id<TagA> a{42};
+    core::id::strong_id<TagA> a{ 42 };
     that(a.value == 42);
 
     // core.env
     (void)core::env::set("DEMO_TEST_ENV", "123");
     auto v = core::env::get("DEMO_TEST_ENV");
-    that(v.has_value() && *v == "123");
+    that(v.has_value() && *v == std::string{ "123" });
     (void)core::env::unset("DEMO_TEST_ENV");
 
     // core.path (best-effort existence)

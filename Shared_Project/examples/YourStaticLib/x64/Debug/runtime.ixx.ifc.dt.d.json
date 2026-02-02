@@ -1,0 +1,10 @@
+{
+    "Version": "1.2",
+    "Data": {
+        "Source": "c:\\users\\iammi\\source\\repos\\cpp23_internal_entrypoint_staticlib_base_template\\shared_project\\modules\\runtime.ixx",
+        "ProvidedModule": "runtime",
+        "Includes": [],
+        "ImportedModules": [],
+        "ImportedHeaderUnits": []
+    }
+}

@@ -1,0 +1,22 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "x64\\Debug\\core.assert.obj",
+            "outputs": [
+                "x64\\Debug\\core.assert.ixx.ifc.dt.module.json",
+                "x64\\Debug\\core.assert.ixx.ifc.dt.d.json",
+                "x64\\Debug\\core.assert.ifc"
+            ],
+            "provides": [
+                {
+                    "logical-name": "core.assert",
+                    "source-path": "c:\\users\\iammi\\source\\repos\\cpp23_internal_entrypoint_staticlib_base_template\\shared_project\\modules\\core.assert.ixx",
+                    "is-interface": true
+                }
+            ],
+            "requires": []
+        }
+    ]
+}

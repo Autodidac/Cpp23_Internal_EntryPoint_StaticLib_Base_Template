@@ -1,0 +1,22 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "x64\\Debug\\mylib.obj",
+            "outputs": [
+                "x64\\Debug\\mylib.ixx.ifc.dt.module.json",
+                "x64\\Debug\\mylib.ixx.ifc.dt.d.json",
+                "x64\\Debug\\mylib.ifc"
+            ],
+            "provides": [
+                {
+                    "logical-name": "mylib",
+                    "source-path": "c:\\users\\iammi\\source\\repos\\cpp23_internal_entrypoint_staticlib_base_template\\shared_project\\modules\\mylib.ixx",
+                    "is-interface": true
+                }
+            ],
+            "requires": []
+        }
+    ]
+}
